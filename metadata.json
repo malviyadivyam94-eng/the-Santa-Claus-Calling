@@ -1,0 +1,6 @@
+{
+  "name": "Santa Claus Calling Bot",
+  "description": "An interactive Hindi voice call experience with Santa Claus featuring real-time WebSocket streaming, Web Audio synthesis, and a personalized Blessing Card.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
